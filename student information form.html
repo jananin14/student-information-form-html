@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Info Form</title>
+</head>
+<body>
+<center>
+<img src="C:\Users\abish\Downloads\Bannari_Amman_Institute_of_Technology_logo.png"alt= "BIT Logo" width="122">
+<h2>BANNARI AMMAN INSTITUTE OF TECHNOLOGY</h2>
+<h4>(An Autonomous Institution Affiliated to Anna University, Chennai)</h4>
+<h4>Approved by AICTE and Accredited by NAAC with 'A+' Grade</h4>
+<h4>SATHYAMANGALAM</h4>
+</center>
+
+
+<hr>
+
+<form action="#" method="post">
+<br>
+<center>
+    <h3>STUDENT INFORMATION FORM</h3>
+    </center>
+
+    <h3><strong>Please provide the details below:</strong></h3>
+
+    <h3>Personal Details</h3>
+
+    <table cellspacing="12">
+
+        <tr>
+            <td><label>Full Name:</label></td>
+            <td>
+                <input type="text"
+                       placeholder="Enter your First name"
+                       pattern="[A-Za-z ]+"
+                       title="Name should contain only alphabets"
+                       required>
+            </td>
+        </tr>
+
+
+
+        <tr>
+            <td><label>Last Name:</label></td>
+            <td>
+                <input type="text"
+                       placeholder="Enter your Last name"
+                       pattern="[A-Za-z ]+"
+                       title="Name should contain only alphabets"
+                       required>
+            </td>
+        </tr>
+    
+
+
+        <tr>
+            <td>Register Number:</td>
+            <td><input type="text" placeholder="737623XXXXXX" required></td>
+        </tr>
+
+        <tr>
+            <td>Date of Birth:</td>
+            <td><input type="date" required></td>
+        </tr>
+
+        <tr>
+            <td>Gender:</td>
+            <td>
+                <input type="radio" name="gender" required> Male
+                <input type="radio" name="gender"> Female
+            </td>
+        </tr>
+    </table>
+
+    <h3>Contact Details</h3>
+
+    <table cellspacing="12">
+        <tr>
+            <td>Email:</td>
+            <td><input type="email" required></td>
+        </tr>
+
+        <tr>
+            <td>Phone Number:</td>
+            <td>
+                <input type="tel"
+                       pattern="[0-9]{10}"
+                       title="Enter exactly 10 digit phone number"
+                       required>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Address:</td>
+            <td><textarea rows="3" cols="30" required></textarea></td>
+        </tr>
+    </table>
+
+    <h3>Academic Details</h3>
+
+    <table cellspacing="12">
+        <tr>
+            <td>Year of Study:</td>
+            <td>
+                <select required>
+                    <option value="">Select</option>
+                    <option>1st Year</option>
+                    <option>2nd Year</option>
+                    <option>3rd Year</option>
+                    <option>4th Year</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Department:</td>
+            <td>
+                <select required>
+                    <option value="">Select</option>
+                    <option>Computer Science Engineering</option>
+                    <option>Information Technology</option>
+                    <option>Civil Engineering</option>
+                    <option>Biomedical Engineering</option>
+                    <option>Biotechnology</option>
+                    <option>Fashion Technology</option>
+                    <option>Food Technology</option>
+                    <option>Electronics and Communication Engineering</option>
+                    <option>Electrical and Electronics Engineering</option>
+                    <option>Mechanical Engineering</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Skills</td>
+            <td>
+                <input type="radio" name="course" required> C
+                <input type="radio" name="course" >Python
+                <input type="radio" name="course" >Java
+                <input type="radio" name="course" >HTML
+                <input type="radio" name="course" >UI/UX
+                <input type="radio" name="course" >Embedded
+                <input type="radio" name="course" >Aptitude
+
+            </td>
+        </tr>
+    
+<tr>
+    <td>Student Photo:</td>
+    <td>
+        <input type="file" accept="image/*" required><br>
+        <small>(Upload image files only – JPG, PNG, JPEG)</small>
+    </td>
+</tr>
+
+<tr>
+    <td>Resume:</td>
+    <td>
+        <input type="file" accept=".pdf" required><br>
+        <small>(Upload PDF files only)</small>
+    </td>
+</tr>
+
+
+
+    </table>
+
+
+
+    <h3>Declaration</h3>
+
+    <input type="checkbox" required>
+    I declare that the above information is true.
+    <br><br>
+
+    <input type="submit" value="Submit">
+&nbsp;&nbsp;&nbsp;&nbsp;
+<input type="reset" value="Reset">
+
+
+</form>
+
+<footer>
+    <center>
+        <p>© 2025 College Student Form</p>
+    </center>
+</footer>
+
+</body>
+</html>
